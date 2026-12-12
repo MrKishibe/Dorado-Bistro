@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>El Dorado Bistro | Menú</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <!-- Favicon -->
+    <link href="img/Logo solo leon.png" rel="icon" data-logo-role="emblem">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css?v=20261212f" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+                <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="page-skeleton" aria-label="Cargando" role="status">
+                <img src="img/logo.png" alt="El Dorado Bistro" class="page-skeleton-logo" width="132" height="132" data-logo-role="primary">
+                <div class="skeleton-brand">El Dorado Bistro</div>
+                <div class="skeleton-line skeleton-line-lg"></div>
+                <div class="skeleton-line skeleton-line-md"></div>
+                <div class="skeleton-line skeleton-line-sm"></div>
+                <div class="skeleton-cards" aria-hidden="true">
+                    <div class="skeleton-card"><div class="skeleton-circle"></div><div class="skeleton-card-lines"><div class="skeleton-line"></div><div class="skeleton-line"></div></div></div>
+                    <div class="skeleton-card"><div class="skeleton-circle"></div><div class="skeleton-card-lines"><div class="skeleton-line"></div><div class="skeleton-line"></div></div></div>
+                </div>
+                <span class="sr-only">Cargando...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar px-3 px-lg-5">
+                <a href="index.html" class="navbar-brand d-flex align-items-center gap-2 p-0">
+                    <span class="brand-logo-wrap"><img src="img/Logo solo leon.png" alt="El Dorado Bistro" class="brand-logo" data-logo-role="emblem"></span>
+                    <span class="brand-text">
+                        <span class="brand-name">El Dorado Bistro</span>
+                        <span class="brand-tagline">Gastronomía · Café · Bar</span>
+                    </span>
+                </a>
+                <div class="d-flex align-items-center gap-2 ms-auto d-lg-none">
+                    <a href="menu.html" class="nav-cart-btn nav-menu-btn" aria-label="Ver menú">
+                        <i class="fa fa-utensils" aria-hidden="true"></i>
+                    </a>
+                    <a href="cart.html" class="nav-cart-btn" aria-label="Ver carrito">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <span class="cart-nav-count" data-cart-count hidden>0</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Abrir menú">
+                        <span class="fa fa-bars"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto align-items-lg-center py-3 py-lg-0">
+                        <a href="index.html" class="nav-item nav-link">Inicio</a>
+                        <a href="contact.html" class="nav-item nav-link">Contacto</a>
+                        <a href="cart.html" class="nav-item nav-link nav-cart-link-desktop">
+                            <span class="nav-cart-label"><i class="fa fa-shopping-cart me-2" aria-hidden="true"></i>Carrito</span>
+                            <span class="cart-nav-count" data-cart-count hidden>0</span>
+                        </a>
+                        <a href="menu.html" class="btn btn-nav-cta ms-lg-3"><i class="fa fa-utensils me-2" aria-hidden="true"></i>Ver Menú</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-xxl py-5 bg-dark hero-header mb-5">
+                <div class="container my-4 py-4">
+                    <div class="hero-page-brand">
+                        <div class="text-center text-lg-start">
+                            <span class="hero-kicker">El Dorado Bistro</span>
+                            <h1 class="display-3 text-white mb-2 animated slideInDown">Nuestro Menú</h1>
+                            <p class="hero-page-subtitle animated fadeIn mb-0">Parrillas, pastas, pizzas, sushi, café y bar · Av. Pedro León Torres con calle 46, Barquisimeto</p>
+                        </div>
+                        <div class="hero-page-logo-frame animated fadeIn">
+                            <img class="hero-page-logo" src="img/logo.png" alt="El Dorado Bistro" data-logo-role="primary">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Menu Start -->
+        <div class="container-xxl py-5" id="menu">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Nuestro Menú</h5>
+                    <h1 class="menu-main-title mb-0">Sabores de <span class="text-primary">El Dorado Bistro</span></h1>
+                    <p class="menu-subtitle">Parrillas, pastas, pizzas, sushi, café y bar. Elige tu favorito y pídelo al toque.</p>
+                    <div class="menu-controls" aria-label="Controles de moneda">
+                        <div class="price-toggle" role="group" aria-label="Elegir moneda de los precios">
+                            <button type="button" class="price-toggle-btn active" data-price-currency="usd" aria-pressed="true">$ USD</button>
+                            <button type="button" class="price-toggle-btn" data-price-currency="bs" aria-pressed="false" disabled>Bs. BCV</button>
+                        </div>
+                        <p class="price-rate" aria-live="polite"><span class="rate-dot is-loading" data-rate-dot aria-hidden="true"></span><span data-rate-text>Consultando tasa BCV...</span></p>
+                    </div>
+                </div>
+                <div class="menu-tabs-sticky">
+                    <ul class="nav nav-pills menu-tabs-nav justify-content-center mb-0">
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab active" data-bs-toggle="pill" href="#entradas">
+                                    <i class="fa fa-bread-slice menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Entradas</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#ensaladas">
+                                    <i class="fa fa-leaf menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Ensaladas</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#carnes">
+                                    <i class="fa fa-drumstick-bite menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Carnes y Parrillas</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#pastas">
+                                    <i class="fa fa-utensils menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Pastas</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#pizzas">
+                                    <i class="fa fa-pizza-slice menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Pizzas</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#sushi">
+                                    <i class="fa fa-fish menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Sushi</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#promociones">
+                                    <i class="fa fa-tags menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Promociones</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#bebidas">
+                                    <i class="fa fa-glass-martini-alt menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Cócteles</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#postres">
+                                    <i class="fa fa-ice-cream menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Postres</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#interno">
+                                    <i class="fa fa-star menu-tab-icon me-2" aria-hidden="true"></i>
+                                    <span class="menu-tab-label">Precio al interno</span>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+                <div class="tab-class text-center wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="tab-content">
+                        <div id="entradas" class="tab-pane fade show p-0 active" data-category-pane="entradas">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">ENTRADAS</h3>
+                                <span class="menu-category-count">7 opciones</span>
+                            </div>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Pan con Ajo Gratinado.jpeg" alt="Pan al Ajo" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pan al Ajo</h5>
+                                                <p class="menu-desc">8 unidades de pan al ajo horneado, dorado y crujiente.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">5,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Tequeños.jpeg" alt="Tequeños" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Tequeños</h5>
+                                                <p class="menu-desc">10 unidades de tequeños crujientes rellenos de queso.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">7,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Bruschettas . Pan con ajo especial.jpeg" alt="Crostinis" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Crostinis</h5>
+                                                <p class="menu-desc">8 unidades con salsa pizzera, queso mozzarella y tocino.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">7,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Salchipapas . Papas locas.jpeg" alt="Papas Fritas" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Papas Fritas</h5>
+                                                <p class="menu-desc">Porción de papas fritas doradas y crujientes.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">7,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Salchipapas . Papas locas.jpeg" alt="Salchipapas" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Salchipapas</h5>
+                                                <p class="menu-desc">Papas fritas con salchichas y salsas de la casa.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">8,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Camarones Rebozados , Empanizados.jpeg" alt="Camarones Rebozados" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Camarones Rebozados</h5>
+                                                <p class="menu-desc">8 unidades de camarones rebozados, dorados y crujientes.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Tenders . Dedos de Pollo.jpeg" alt="Dedos de Pollo" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Dedos de Pollo</h5>
+                                                <p class="menu-desc">Crocantes piezas de pechuga de pollo acompañadas con papas fritas y honey mustard.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="ensaladas" class="tab-pane fade p-0" data-category-pane="ensaladas">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">ENSALADAS</h3>
+                                <span class="menu-category-count">3 opciones</span>
+                            </div>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Ensalada César con Pollo.jpeg" alt="Ensalada César" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Ensalada César</h5>
+                                                <p class="menu-desc">Lechuga romana con aderezo César, tocineta, pollo, queso parmesano y crotones de pan.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Ensalada Caprese.jpeg" alt="Ensalada Caprese" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Ensalada Caprese</h5>
+                                                <p class="menu-desc">Ruedas de tomate y mozzarella aderezadas con pesto de albahaca.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Ensalada César con Pollo.jpeg" alt="Ensalada César con Camarones" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Ensalada César con Camarones</h5>
+                                                <p class="menu-desc">Lechuga romana con aderezo César, camarones, tocineta, queso parmesano y crotones.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">12,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="carnes" class="tab-pane fade p-0" data-category-pane="carnes">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">POLLOS, CARNES Y PARRILLAS</h3>
+                                <span class="menu-category-count">9 opciones</span>
+                            </div>
+                            <p class="menu-category-note">Los precios de la carta no incluyen IVA.</p>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Pechuga Mixta a la BBQ (con jamón y queso fundido).jpeg" alt="Pechuga Mixta a la BBQ" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pechuga Mixta a la BBQ</h5>
+                                                <p class="menu-desc">Corte de pechuga a la parrilla, servido con jamón inglés y queso edam, con papas fritas.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Milanesa de Pollo al Grill.jpeg" alt="Milanesa de Pollo al Grill" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Milanesa de Pollo al Grill</h5>
+                                                <p class="menu-desc">Tierna milanesa de pollo a la parrilla con crujientes papas fritas y ensalada mixta.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Lomo de Cerdo.jpeg" alt="Lomo de Cerdo" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Lomo de Cerdo</h5>
+                                                <p class="menu-desc">Jugoso corte de cerdo, acompañado de papas fritas y ensalada mixta.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Lomo de Res.jpeg" alt="Lomo de Res" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Lomo de Res</h5>
+                                                <p class="menu-desc">Jugoso corte de res, acompañado de papas fritas y ensalada mixta.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Costillas a la BBQ.jpeg" alt="Costillas a la BBQ" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Costillas a la BBQ</h5>
+                                                <p class="menu-desc">Jugosas costillas de cerdo asadas, cubiertas con salsa BBQ, papas fritas y ensalada.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">17,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Pollo a la Canasta.jpeg" alt="Pollo a la Canasta" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pollo a la Canasta</h5>
+                                                <p class="menu-desc">8 piezas de pollo acompañadas con guarnición de papas y ensalada.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">18,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Pollo a la Brasa.jpeg" alt="Pollo a la Brasa" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pollo a la Brasa</h5>
+                                                <p class="menu-desc">1 pollo entero asado, sabor ahumado, acompañado de papas fritas, ensalada mixta y hallaquitas.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">19,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Parrilla Mixta.jpeg" alt="Parrilla Mixta" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Parrilla Mixta</h5>
+                                                <p class="menu-desc">400g de lomito tierno, 300g de milanesa de pollo a la parrilla y chorizo, servido con papas fritas y ensalada mixta.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">29,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Parrilla Mar y Tierra.jpeg" alt="Parrilla Mar y Tierra" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Parrilla Mar y Tierra</h5>
+                                                <p class="menu-desc">300g de frutos del mar, 400g de lomito jugoso y 300g de milanesa de pollo, con papas fritas y ensalada mixta.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">34,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="pastas" class="tab-pane fade p-0" data-category-pane="pastas">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">PASTAS</h3>
+                                <span class="menu-category-count">3 opciones</span>
+                            </div>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Linguini al pesto con filete de pollo al grill .jpeg" alt="Pastas Clásicas" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pastas Clásicas</h5>
+                                                <p class="menu-desc">Linguini, Rigatoni, Ravioles o Sorrentinos. Salsa: Pesto, Alfredo o Boloñesa. Proteína: filete de pollo al grill o chuleta ahumada al grill.</p>
+                                                <p class="menu-note">Adicionales: Alfredo especial +4,00$ · Costilla BBQ o corte de solomo +6,00$.</p>
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Pasticho gratinado.jpeg" alt="Pasticho" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pasticho</h5>
+                                                <p class="menu-desc">Láminas de pasta en salsa bechamel y boloñesa gratinada con queso edam, gouda y mozzarella.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Fettuccini en salsa de camarones.jpeg" alt="Fettuccini en Salsa de Camarones" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Fettuccini en Salsa de Camarones</h5>
+                                                <p class="menu-desc">Camarones marinados en salsa aurora (roja) o bechamel, bañados en queso pecorino.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">11,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="pizzas" class="tab-pane fade p-0" data-category-pane="pizzas">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">PIZZAS</h3>
+                                <span class="menu-category-count">16 opciones</span>
+                            </div>
+                            <p class="menu-category-note">Tamaños: <strong>M</strong> = Mediana · <strong>F</strong> = Familiar · <strong>G</strong> = Grande.</p>
+                            <div class="row g-4">
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="9" data-pizza-price-f="11" data-pizza-price-g="14">
+                                        <img src="img/pizzas/Americana.jpeg" alt="Pizza Americana" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Americana</h5>
+                                                <p class="menu-desc">Jamón jugoso y queso mozzarella.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="9,00$">9,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="10" data-pizza-price-f="12" data-pizza-price-g="15">
+                                        <img src="img/pizzas/Full Pepperoni.jpeg" alt="Pizza Full Pepperoni" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Full Pepperoni</h5>
+                                                <p class="menu-desc">Rodajas de pepperoni y queso mozzarella.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="10,00$">10,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="10" data-pizza-price-f="12" data-pizza-price-g="15">
+                                        <img src="img/pizzas/Hawaiana.jpeg" alt="Pizza Hawaiana" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Hawaiana</h5>
+                                                <p class="menu-desc">Piña, durazno, maíz dulce, mozzarella y jamón.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="10,00$">10,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="10" data-pizza-price-f="14" data-pizza-price-g="16">
+                                        <img src="img/pizzas/Florencia.jpeg" alt="Pizza Florencia" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Florencia</h5>
+                                                <p class="menu-desc">Jamón tierno, tocineta, pimiento rojo asado y maíz.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="10,00$">10,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="10" data-pizza-price-f="15" data-pizza-price-g="16">
+                                        <img src="img/pizzas/Vegetariana.jpeg" alt="Pizza Vegetariana" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Vegetariana</h5>
+                                                <p class="menu-desc">Queso mozzarella, pimentón, cebolla en tiras, tomate en rodajas, champiñón, maíz y aceitunas.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="10,00$">10,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="11" data-pizza-price-f="13" data-pizza-price-g="15">
+                                        <img src="img/pizzas/Super Pepperoni.jpeg" alt="Pizza Super Pepperoni" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Super Pepperoni</h5>
+                                                <p class="menu-desc">Abundante pepperoni con trozos de cebolla y maíz, sobre queso dorado.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="11,00$">11,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="11" data-pizza-price-f="14" data-pizza-price-g="17">
+                                        <img src="img/pizzas/Picasso.jpeg" alt="Pizza Picasso" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Picasso</h5>
+                                                <p class="menu-desc">Anchoas, pimiento dulce, champiñones y tocineta.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="11,00$">11,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="12" data-pizza-price-f="14" data-pizza-price-g="17">
+                                        <img src="img/pizzas/Carnívora a la BBQ.jpeg" alt="Pizza Carnívora a la BBQ" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Carnívora a la BBQ</h5>
+                                                <p class="menu-desc">Queso mozzarella, chorizo, cebolla en tiras, jamón inglés y costilla a la BBQ.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="12,00$">12,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="12" data-pizza-price-f="15" data-pizza-price-g="18">
+                                        <img src="img/pizzas/Triple Queso.jpeg" alt="Pizza Triple Queso" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Triple Queso</h5>
+                                                <p class="menu-desc">Salsa pizzera con triple porción de queso.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="12,00$">12,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="12" data-pizza-price-f="15" data-pizza-price-g="18">
+                                        <img src="img/pizzas/4 Estaciones.jpeg" alt="Pizza 4 Estaciones" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza 4 Estaciones</h5>
+                                                <p class="menu-desc">Americana, Florencia, Pepperoni y pollo en tiras.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="12,00$">12,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="12" data-pizza-price-f="15" data-pizza-price-g="19">
+                                        <img src="img/pizzas/Mediterránea.jpeg" alt="Pizza Mediterránea" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Mediterránea</h5>
+                                                <p class="menu-desc">Queso mozzarella, pimentón en trozos y camarones al ajillo.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="12,00$">12,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="12" data-pizza-price-f="15" data-pizza-price-g="19">
+                                        <img src="img/pizzas/Camarones.jpeg" alt="Pizza Camarones" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Camarones</h5>
+                                                <p class="menu-desc">Queso mozzarella, pimentón en trozos y camarones al ajillo.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="12,00$">12,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="12" data-pizza-price-f="16" data-pizza-price-g="20">
+                                        <img src="img/pizzas/Chicken BBQ.jpeg" alt="Pizza Chicken BBQ" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Chicken BBQ</h5>
+                                                <p class="menu-desc">Tiras de pollo jugoso, aceitunas, jamón, pimiento, cebolla y salsa BBQ.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="12,00$">12,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="13" data-pizza-price-f="16" data-pizza-price-g="20">
+                                        <img src="img/pizzas/Super FP.jpeg" alt="Pizza Super FP" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Super FP</h5>
+                                                <p class="menu-desc">Costillas de cerdo tiernas, maíz dulce y cebolla caramelizada, coronado con pimiento asado y queso.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="13,00$">13,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="13" data-pizza-price-f="16" data-pizza-price-g="20">
+                                        <img src="img/pizzas/Super Costillas a la BBQ.jpeg" alt="Pizza Super Costillas a la BBQ" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Super Costillas a la BBQ</h5>
+                                                <p class="menu-desc">Costillas de cerdo a la BBQ con queso mozzarella.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="13,00$">13,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-xl-4">
+                                    <div class="menu-item menu-item-pizza" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-price-range="true" data-pizza-price-m="15" data-pizza-price-f="18" data-pizza-price-g="21">
+                                        <img src="img/pizzas/Super Dorado.jpeg" alt="Pizza Super Dorado" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pizza Super Dorado</h5>
+                                                <p class="menu-desc">Tocineta crujiente, aceitunas, cebolla y pimiento.</p>
+                                            </div>
+                                            <div class="menu-item-bottom pizza-card-bottom">
+    <div class="pizza-from-price">
+        <span class="pizza-from-label">Desde</span>
+        <strong class="menu-price" data-price-usd="15,00$">15,00$</strong>
+    </div>
+    <button type="button" class="pizza-open-btn" data-pizza-open>
+        <i class="fa fa-pizza-slice" aria-hidden="true"></i><span>Elegir tamaño</span>
+    </button>
+</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="sushi" class="tab-pane fade p-0" data-category-pane="sushi">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">SUSHI</h3>
+                                <span class="menu-category-count">15 opciones</span>
+                            </div>
+                            <p class="menu-category-note">Todos los rolls van envueltos en arroz, alga nori y topping. Salsas adicionales: anguila, Fuji, Teriyaki, Soya, Mayo Spicy y Acevichada.</p>
+                            <h4 class="menu-subhead">Sushi Frío</h4>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Dinamita.jpeg" alt="Dinamita" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Dinamita</h5>
+                                                <p class="menu-desc">Relleno de pasta dinamita; topping de cangrejo.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Avocado.jpeg" alt="Avocado" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Avocado</h5>
+                                                <p class="menu-desc">Relleno de camarones, queso crema, aguacate y cebollín; topping de aguacate.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Kani.jpeg" alt="Kani" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Kani</h5>
+                                                <p class="menu-desc">Relleno de cangrejo tempurizado, queso crema y vegetales salteados; topping de pasta dinamita.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Acevichado.jpeg" alt="Acevichado" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Acevichado</h5>
+                                                <p class="menu-desc">Relleno de ceviche y aguacate; topping de ceviche.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">12,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Sakana.jpeg" alt="Sakana" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Sakana</h5>
+                                                <p class="menu-desc">Relleno de camarones rebozados, queso crema, pepino en bastones, aguacate y cebollín; topping de salmón y pescado blanco.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Dragón.jpeg" alt="Dragón" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Dragón</h5>
+                                                <p class="menu-desc">Relleno de pulpo y camarones; topping de salmón flameado.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Tuna.jpeg" alt="Tuna" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Tuna</h5>
+                                                <p class="menu-desc">Relleno de atún fresco, queso crema, aguacate y cebollín; topping de atún.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <h4 class="menu-subhead mt-5">Sushi Tempura</h4>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Tigger.jpeg" alt="Tigger" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Tigger</h5>
+                                                <p class="menu-desc">Relleno de camarones, queso crema y aguacate; topping de camarones.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Chicken.jpeg" alt="Chicken" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Chicken</h5>
+                                                <p class="menu-desc">Relleno de pollo salteado y queso crema.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Chicken Bacon.jpeg" alt="Chicken Bacon" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Chicken Bacon</h5>
+                                                <p class="menu-desc">Relleno de pollo salteado, queso crema y plátano; topping de pollo y tocineta.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Mar y Tierra.jpeg" alt="Mar y Tierra" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Mar y Tierra</h5>
+                                                <p class="menu-desc">Relleno de pescado blanco, camarones y queso crema; topping de lomo saltado.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">12,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Summer.jpeg" alt="Summer" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Summer</h5>
+                                                <p class="menu-desc">Atún acompañado con queso fundido, batata y plátano frito.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">12,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Fuji.jpeg" alt="Fuji" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Fuji</h5>
+                                                <p class="menu-desc">Relleno de cangrejo tempurizado, camarones, queso crema y aguacate.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Tokio.jpeg" alt="Tokio" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Tokio</h5>
+                                                <p class="menu-desc">Relleno de salmón al panko, pasta dinamita, queso crema y aguacate; topping de camarones y pescado blanco.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Suchi/Dorado.jpeg" alt="Dorado" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Dorado</h5>
+                                                <p class="menu-desc">Relleno de salmón, pescado blanco, queso crema y cangrejo; topping de camarones y pasta dinamita.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">14,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="promociones" class="tab-pane fade p-0" data-category-pane="promociones">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">PROMOCIONES</h3>
+                                <span class="menu-category-count">12 opciones</span>
+                            </div>
+                            <p class="menu-category-note"><strong>Solo por Delivery.</strong> Ubicación: Av. Pedro León Torres con calle 46, Barquisimeto.</p>
+                            <h4 class="menu-subhead">Combos de Solo Pizzas</h4>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 americana + refresco.png" alt="1 Pizza Americana Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">1 Pizza Americana Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Una pizza americana familiar con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">8,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 hawaiana + refresco.png" alt="1 Pizza Hawaiana Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">1 Pizza Hawaiana Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Una pizza hawaiana familiar con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">9,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 peperoni + refresco.png" alt="1 Pizza Pepperoni Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">1 Pizza Pepperoni Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Una pizza de pepperoni familiar con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">9,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 florencia + refresco.png" alt="1 Pizza Florencia Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">1 Pizza Florencia Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Una pizza Florencia familiar con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/2 pizzas americanas.png" alt="2 Pizzas Americana Familiar" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">2 Pizzas Americana Familiar</h5>
+                                                <p class="menu-desc">Dos pizzas americanas familiares. Incluye Pepsi.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/2 peperoni + refresco.png" alt="2 Pizzas Pepperoni Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">2 Pizzas Pepperoni Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Dos pizzas de pepperoni familiares con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">15,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/2 florencias + refresco.png" alt="2 Pizzas Florencias Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">2 Pizzas Florencias Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Dos pizzas Florencia familiares con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">15,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/2 hawaianas + refresco.png" alt="2 Pizzas Hawaianas Familiar + Refresco 1L" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">2 Pizzas Hawaianas Familiar + Refresco 1L</h5>
+                                                <p class="menu-desc">Dos pizzas hawaianas familiares con refresco de 1 litro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">15,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <h4 class="menu-subhead mt-5">Combos Pizza + Sushi</h4>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 americana + 12 rolls + refresco.png" alt="1 Pizza Americana Familiar + 12 Rolls" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">1 Pizza Americana Familiar + 12 Rolls</h5>
+                                                <p class="menu-desc">Una pizza americana familiar acompañada de 12 rolls de sushi.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">15,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 florenncia + 12 rolls.png" alt="1 Pizza Florencia Familiar + 12 Rolls" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">1 Pizza Florencia Familiar + 12 Rolls</h5>
+                                                <p class="menu-desc">Una pizza Florencia familiar acompañada de 12 rolls de sushi.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">18,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/2 americana + 12 rolls + refresco.png" alt="2 Pizzas Americanas Familiar + Refresco 1L + 12 Rolls" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">2 Pizzas Americanas Familiar + Refresco 1L + 12 Rolls</h5>
+                                                <p class="menu-desc">Dos pizzas americanas familiares, refresco de 1 litro y 12 rolls de sushi.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">18,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Solo delivery/1 florenncia + 12 rolls + refresco.png" alt="2 Pizzas Florencias Familiar + Refresco 1L + 12 Rolls" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">2 Pizzas Florencias Familiar + Refresco 1L + 12 Rolls</h5>
+                                                <p class="menu-desc">Dos pizzas Florencia familiares, refresco de 1 litro y 12 rolls de sushi.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">22,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="bebidas" class="tab-pane fade p-0" data-category-pane="bebidas">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">CÓCTELES Y BEBIDAS</h3>
+                                <span class="menu-category-count">10 opciones</span>
+                            </div>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Shots de tequila.png" alt="Shots de Tequila" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Shots de Tequila</h5>
+                                                <p class="menu-desc">6 shots de tequila para compartir.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">6,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/piña colada.png" alt="Piña Colada" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Piña Colada</h5>
+                                                <p class="menu-desc">Cóctel tropical a base de piña, coco, ron y leche.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">6,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Pantera rosa.png" alt="Pantera Rosa" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pantera Rosa</h5>
+                                                <p class="menu-desc">Cóctel a base de coco, leche, fresa y vodka.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">6,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Ruso negro.png" alt="Ruso Negro" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Ruso Negro</h5>
+                                                <p class="menu-desc">Cóctel a base de vodka y licor de café.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">6,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Ruso blanco.png" alt="Ruso Blanco" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Ruso Blanco</h5>
+                                                <p class="menu-desc">Cóctel a base de vodka, licor de café y 2 oz de leche.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">6,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/The beach.png" alt="Sex on the Beach" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Sex on the Beach</h5>
+                                                <p class="menu-desc">Vodka, ron de coco, licor de limón, naranja y granadina.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">6,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Nube Fresa.png" alt="Nube Fresa" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Nube Fresa</h5>
+                                                <p class="menu-desc">Trago de fresa a base de vodka, Baileys y leche, cubierto con crema chantilly, leche condensada y fresa.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">7,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Reina.png" alt="Súper Margarita Reina" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Súper Margarita Reina</h5>
+                                                <p class="menu-desc">Tequila, vodka y ron con 3 Coronitas.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Reina Pasion.png" alt="Súper Margarita Reina Pasión" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Súper Margarita Reina Pasión</h5>
+                                                <p class="menu-desc">Frutos rojos a base de tequila y vodka con 3 Coronitas.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/bebidas/Reina blue.png" alt="Súper Margarita Reina Blue" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Súper Margarita Reina Blue</h5>
+                                                <p class="menu-desc">Coco azul a base de tequila, vodka y ron con 3 Coronitas.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">10,00$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="postres" class="tab-pane fade p-0" data-category-pane="postres">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">POSTRES</h3>
+                                <span class="menu-category-count">1 opción</span>
+                            </div>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
+                                        <img src="img/Postres/Fresas con crema.png" alt="Fresas con Crema" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Fresas con Crema</h5>
+                                                <p class="menu-desc">Fresas frescas con crema dulce y suave.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price">5,99$</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="interno" class="tab-pane fade p-0" data-category-pane="interno">
+                            <div class="menu-category-head">
+                                <h3 class="menu-category-title">PRECIO PROPORCIONADO AL INTERNO</h3>
+                                <span class="menu-category-count">11 opciones</span>
+                            </div>
+                            <p class="menu-category-note">Platos y postres sin precio público. Consulta el precio proporcionado al interno.</p>
+                            <h4 class="menu-subhead">Platos Especiales / Ejecutivos</h4>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Almuersos/Pollo a la plancha.png" alt="Pollo a la Plancha" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pollo a la Plancha</h5>
+                                                <p class="menu-desc">Acompañado de arroz blanco, ensalada César fresca y pan al ajo tostado.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Almuersos/Lomito especial.png" alt="Lomito Especial" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Lomito Especial</h5>
+                                                <p class="menu-desc">Servido con arroz blanco, papas al horno y ensalada César fresca.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Almuersos/Cordon bleu.png" alt="Cordon Bleu" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Cordon Bleu</h5>
+                                                <p class="menu-desc">Relleno y gratinado, acompañado de arroz blanco, puré de papa cremoso y ensalada César.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Almuersos/Pollo empanizado crujiente.png" alt="Pollo Empanizado Crujiente" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pollo Empanizado Crujiente</h5>
+                                                <p class="menu-desc">Servido con arroz blanco, papas fritas doradas y ensalada rallada fresca.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Almuersos/chuleta a la plancha.png" alt="Chuleta a la Plancha" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Chuleta a la Plancha</h5>
+                                                <p class="menu-desc">Acompañada de arroz blanco, papas fritas doradas y ensalada rallada fresca.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <h4 class="menu-subhead mt-5">Postres</h4>
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Postres/Pie de limon.png" alt="Pie de Limón" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Pie de Limón</h5>
+                                                <p class="menu-desc">Relleno cremoso y ácido sobre base de galleta dorada con merengue flameado.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Postres/selva negra.png" alt="Selva Negra" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Selva Negra</h5>
+                                                <p class="menu-desc">Bizcocho de chocolate con jarabe de cerezas, relleno de nata montada, virutas de chocolate y cerezas marroquí.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Postres/Re velvet.png" alt="Red Velvet" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Red Velvet</h5>
+                                                <p class="menu-desc">Bizcocho rojo esponjoso cubierto con frosting de queso crema.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Postres/Mil hojas.png" alt="Mil Hojas" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Mil Hojas</h5>
+                                                <p class="menu-desc">Capas de masa hojaldre intercaladas con crema diplomática y dulce de leche artesanal.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Postres/quesillo.png" alt="Quesillo" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Quesillo</h5>
+                                                <p class="menu-desc">Flan de leche envuelto en caramelo dorado.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
+                                        <img src="img/Postres/3 leches.png" alt="Tres Leches" loading="lazy">
+                                        <div class="menu-item-body">
+                                            <div class="menu-item-top">
+                                                <h5 class="menu-name">Tres Leches</h5>
+                                                <p class="menu-desc">Bizcocho genovés empapado en mezcla de tres leches con toque de ron, merengue suizo y fresa brigadeiro.</p>
+
+                                            </div>
+                                            <div class="menu-item-bottom">
+                                                <span class="menu-price menu-price-internal" data-no-convert>Precio proporcionado al interno</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menu End -->
+
+
+        <!-- Footer Start -->
+        <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <span class="footer-logo-wrap"><img src="img/logo.png" alt="El Dorado Bistro" class="footer-logo" data-logo-role="emblem"></span>
+                            <div>
+                                <h4 class="footer-brand-name mb-1">El Dorado Bistro</h4>
+                                <span class="footer-brand-tagline">Gastronomía · Café · Bar</span>
+                            </div>
+                        </div>
+                        <p class="footer-address mb-0"><i class="fa fa-map-marker-alt me-2" aria-hidden="true"></i>Av. Pedro León Torres con calle 46 - Barquisimeto</p>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Empresa</h4>
+                        <a class="btn btn-link" href="about.html">Sobre Nosotros</a>
+                        <a class="btn btn-link" href="contact.html">Contacto</a>
+                        <a class="btn btn-link" href="menu.html">Menú</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Contacto</h4>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i><a href="https://www.google.com/maps/search/?api=1&query=Av.+Pedro+Le%C3%B3n+Torres+con+calle+46%2C+Barquisimeto" target="_blank" class="text-light">Ver ubicación en el mapa</a></p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+584264519849</p>
+                        <p class="mb-2"><i class="fa fa-comments me-3"></i><a href="https://wa.me/584264519849" target="_blank" class="text-light">Escríbenos por WhatsApp</a></p>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Horarios</h4>
+                        <h5 class="text-light fw-normal">lunes a domingo</h5>
+                        <p>07PM - 12AM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container">
+                    <p>© 2026 El Dorado Bistro. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+    </div>
+
+        <!-- Menu Image Modal -->
+    <div class="modal fade product-modal" id="menuImageModal" tabindex="-1" aria-labelledby="menuImageModalName" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered product-modal-dialog">
+            <div class="modal-content product-modal-content">
+                <button type="button" class="product-modal-close" data-bs-dismiss="modal" aria-label="Cerrar">
+                    <i class="fa fa-times" aria-hidden="true"></i>
+                </button>
+                <div class="modal-body product-modal-body">
+                    <div class="row g-0 align-items-stretch">
+                        <div class="col-md-5">
+                            <div class="product-modal-media">
+                                <span class="product-modal-badge" id="menuImageModalCategory">Producto</span>
+                                <img id="menuImageModalImg" class="product-modal-img" alt="">
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="product-modal-info">
+                                <p class="product-modal-kicker mb-2">El Dorado Bistro</p>
+                                <h4 class="product-modal-title" id="menuImageModalName"></h4>
+                                <p class="product-modal-desc" id="menuImageModalDesc"></p>
+                                <div class="product-modal-price-wrap">
+                                    <span class="product-modal-price-label">Precio</span>
+                                    <div class="product-modal-price" id="menuImageModalPrice"></div>
+                                </div>
+                                <div class="product-modal-sizes" id="menuImageModalSizes" hidden>
+                                    <span class="product-modal-sizes-label">Tamaño</span>
+                                    <div class="product-modal-size-options" role="group" aria-label="Seleccionar tamaño">
+                                        <button type="button" class="product-size-option" data-modal-size="m" aria-pressed="false">
+                                            <span class="product-size-name">Mediana</span>
+                                            <span class="product-size-price"></span>
+                                        </button>
+                                        <button type="button" class="product-size-option" data-modal-size="f" aria-pressed="false">
+                                            <span class="product-size-name">Familiar</span>
+                                            <span class="product-size-price"></span>
+                                        </button>
+                                        <button type="button" class="product-size-option" data-modal-size="g" aria-pressed="false">
+                                            <span class="product-size-name">Grande</span>
+                                            <span class="product-size-price"></span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="product-modal-actions">
+                                    <div class="product-modal-qty" aria-label="Seleccionar cantidad">
+                                        <button type="button" class="product-qty-btn" data-modal-qty="minus" aria-label="Disminuir cantidad">−</button>
+                                        <input type="number" class="product-qty-input" id="menuImageModalQty" value="1" min="1" max="99" inputmode="numeric" aria-label="Cantidad">
+                                        <button type="button" class="product-qty-btn" data-modal-qty="plus" aria-label="Aumentar cantidad">+</button>
+                                    </div>
+                                    <button type="button" class="btn btn-primary product-modal-add" data-modal-add>
+                                        <i class="fa fa-cart-plus me-2" aria-hidden="true"></i>Agregar al carrito
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Cart Start -->
+    <button type="button" class="cart-fab" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrito de compras">
+        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+        <span class="cart-fab-count" data-cart-count hidden>0</span>
+    </button>
+
+        <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header cart-drawer-header">
+            <h5 class="offcanvas-title cart-drawer-title" id="cartOffcanvasLabel">
+                <span class="cart-drawer-icon"><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>
+                <span>Tu pedido</span>
+            </h5>
+            <button type="button" class="cart-drawer-close" data-bs-dismiss="offcanvas" aria-label="Cerrar">
+                <i class="fa fa-times" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column cart-drawer-body" data-cart-root>
+            <div class="cart-empty text-center my-auto" data-cart-empty>
+                <div class="cart-empty-emblem">
+                    <img src="img/Logo solo leon.png" alt="El Dorado Bistro" data-logo-role="emblem">
+                </div>
+                <p class="fw-bold mb-1">Tu carrito está vacío</p>
+                <p class="small text-muted mb-0">Agrega productos con el botón <strong>+ Agregar</strong> del menú.</p>
+            </div>
+            <div class="cart-content d-none" data-cart-content>
+                <div class="cart-items" data-cart-items></div>
+                <div class="cart-summary cart-drawer-summary mt-auto">
+                    <div class="cart-total-row">
+                        <span>Total</span>
+                        <strong data-cart-total></strong>
+                    </div>
+                    <p class="cart-total-secondary mb-1" data-cart-total-secondary></p>
+                    <p class="cart-rate-note mb-3" data-cart-rate-note></p>
+                    <a href="cart.html" class="btn btn-primary w-100 py-3 mb-2 cart-continue-btn">
+                        CONTINUAR CON EL PEDIDO <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i>
+                    </a>
+                    <button type="button" class="cart-clear cart-clear-block" data-cart-clear>
+                        <i class="fa fa-trash-alt" aria-hidden="true"></i><span>Vaciar carrito</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Cart End -->
+
+    <!-- JavaScript Libraries -->
+    <script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/modules/config.js"></script>
+    <script src="js/modules/brand.js?v=20261212f"></script>
+    <script src="js/modules/ui.js"></script>
+    <script src="js/modules/prices.js?v=20261212e"></script>
+    <script src="js/modules/menu-modal.js?v=20261212e"></script>
+    <script src="js/modules/cart.js?v=20261212e"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
