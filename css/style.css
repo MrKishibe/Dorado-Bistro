@@ -2571,6 +2571,62 @@ a:hover {
     color: #080808 !important;
 }
 
+/* Foco y estado activo en dorado: elimina el halo rojo de Bootstrap */
+.btn-outline-primary:focus,
+.btn-outline-primary.focus,
+.btn-outline-primary:not(:disabled):not(.disabled):active,
+.btn-outline-primary:not(:disabled):not(.disabled).active,
+.btn-outline-primary:not(:disabled):not(.disabled):active:focus,
+.btn-outline-primary:not(:disabled):not(.disabled).active:focus {
+    background: rgba(212, 175, 55, .16) !important;
+    border-color: var(--gold) !important;
+    color: var(--gold-bright) !important;
+    box-shadow: 0 0 0 .2rem rgba(212, 175, 55, .28) !important;
+}
+
+.btn-outline-primary:disabled,
+.btn-outline-primary.disabled {
+    background: transparent !important;
+    border-color: rgba(212, 175, 55, .3) !important;
+    color: rgba(212, 175, 55, .55) !important;
+}
+
+/* Asteriscos de campo requerido en dorado, sin rojo residual */
+.cart-page-summary .text-danger,
+.checkout-fields .text-danger {
+    color: var(--gold) !important;
+}
+
+/* Nota del pedido: bloque estático y ampliable por el usuario */
+.order-note-block {
+    padding: 14px 14px 12px;
+    background: var(--surface);
+    border: 1px solid var(--gold-border);
+    border-radius: 14px;
+}
+
+.order-note-block .form-label {
+    color: var(--ivory);
+}
+
+.order-note-block .order-note-input {
+    display: block;
+    width: 100%;
+    min-height: 108px;
+    padding: 10px 12px;
+    background-color: var(--surface-deep) !important;
+    border-color: var(--gold-border) !important;
+    color: var(--ivory) !important;
+    line-height: 1.55;
+    resize: none;
+    overflow: auto;
+}
+
+.order-note-block .order-note-input:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 0 .2rem rgba(212, 175, 55, .18) !important;
+}
+
 .btn-link {
     color: var(--gold) !important;
 }
