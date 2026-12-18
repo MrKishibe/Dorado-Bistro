@@ -11,8 +11,8 @@ window.ElDorado.cart = (function () {
 
   let root, itemsContainer, fab, countBadges, emptyState, content, totalElement, secondaryTotal, rateNote;
   let whatsappButton, clearButton, noteInput, nameInput, nameError, atLocalBox, atLocalInput, tableWrap, tableInput;
-  let addressWrap, addressInput, addressError;
-  let referenceInput, proofWrap, paymentDetails, paymentDetailsText, paymentToggleBtn;
+  let orderTypeBlock, localNote, addressWrap, addressInput, addressError;
+  let referenceInput, proofWrap, paymentDetails, paymentDetailsText, paymentToggleBtn, paymentToggleLabel;
   let modalElement, modalAdd;
 
   let cart = [];
@@ -221,8 +221,19 @@ window.ElDorado.cart = (function () {
     const isDelivery = deliveryMode === 'delivery';
     const atLocal = Boolean(atLocalInput && atLocalInput.checked && !isDelivery);
 
+    // Dirección y referencia solo aplican al delivery; la mesa solo al local.
     if (addressWrap) addressWrap.hidden = !isDelivery;
     if (tableWrap) tableWrap.hidden = !atLocal;
+    if (addressInput) {
+      addressInput.disabled = !isDelivery;
+      addressInput.required = isDelivery;
+    }
+    if (tableInput) tableInput.disabled = !atLocal;
+
+    if (atLocalBox) atLocalBox.classList.toggle('is-local', atLocal);
+    if (orderTypeBlock) orderTypeBlock.classList.toggle('is-local', atLocal);
+    if (localNote) localNote.hidden = !atLocal;
+
     if (!isDelivery) setFieldError(addressInput, addressError, '');
     if (!atLocal) {
       const tableError = root.querySelector('[data-cart-table-error]');
@@ -231,6 +242,11 @@ window.ElDorado.cart = (function () {
 
     if (paymentToggleBtn) {
       paymentToggleBtn.setAttribute('aria-expanded', showPaymentDetails ? 'true' : 'false');
+    }
+    if (paymentToggleLabel) {
+      paymentToggleLabel.textContent = showPaymentDetails
+        ? 'Ocultar datos de pago'
+        : 'Pagar por Pago Móvil o Transferencia';
     }
     if (paymentDetails) paymentDetails.hidden = !showPaymentDetails;
     if (proofWrap) proofWrap.hidden = !showPaymentDetails;
@@ -691,6 +707,8 @@ window.ElDorado.cart = (function () {
     atLocalInput = root ? root.querySelector('[data-cart-at-local]') : null;
     tableWrap = root ? root.querySelector('[data-cart-table-wrap]') : null;
     tableInput = root ? root.querySelector('[data-cart-table]') : null;
+    orderTypeBlock = root ? root.querySelector('[data-cart-order-type]') : null;
+    localNote = root ? root.querySelector('[data-cart-local-note]') : null;
     addressWrap = root ? root.querySelector('[data-cart-address-wrap]') : null;
     addressInput = root ? root.querySelector('[data-cart-address]') : null;
     addressError = root ? root.querySelector('[data-cart-address-error]') : null;
@@ -699,6 +717,7 @@ window.ElDorado.cart = (function () {
     paymentDetails = root ? root.querySelector('[data-payment-details]') : null;
     paymentDetailsText = root ? root.querySelector('[data-payment-details-text]') : null;
     paymentToggleBtn = root ? root.querySelector('[data-toggle-payment-details]') : null;
+    paymentToggleLabel = root ? root.querySelector('[data-payment-toggle-label]') : null;
     modalElement = document.getElementById('menuImageModal');
     modalAdd = document.querySelector('[data-modal-add]');
 

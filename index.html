@@ -25,7 +25,7 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css?v=20261212h" rel="stylesheet">
+    <link href="css/style.css?v=20261218m" rel="stylesheet">
 </head>
 
 <body>
@@ -205,71 +205,92 @@
                         <p class="price-rate" aria-live="polite"><span class="rate-dot is-loading" data-rate-dot aria-hidden="true"></span><span data-rate-text>Consultando tasa BCV...</span></p>
                     </div>
                 </div>
-                <div class="menu-tabs-sticky">
-                    <ul class="nav nav-pills menu-tabs-nav justify-content-center mb-0">
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab active" data-bs-toggle="pill" href="#entradas">
-                                    <i class="fa fa-bread-slice menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Entradas</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#ensaladas">
-                                    <i class="fa fa-leaf menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Ensaladas</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#carnes">
-                                    <i class="fa fa-drumstick-bite menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Carnes y Parrillas</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#pastas">
-                                    <i class="fa fa-utensils menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Pastas</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#pizzas">
-                                    <i class="fa fa-pizza-slice menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Pizzas</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#sushi">
-                                    <i class="fa fa-fish menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Sushi</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#promociones">
-                                    <i class="fa fa-tags menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Promociones</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#bebidas">
-                                    <i class="fa fa-glass-martini-alt menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Cócteles</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#postres">
-                                    <i class="fa fa-ice-cream menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Postres</span>
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#interno">
-                                    <i class="fa fa-star menu-tab-icon me-2" aria-hidden="true"></i>
-                                    <span class="menu-tab-label">Precio al interno</span>
-                                </a>
-                            </li>
-                    </ul>
+                <div class="menu-toolbar" data-menu-toolbar>
+                    <div class="menu-toolbar-main">
+                        <div class="menu-search-field">
+                            <i class="fa fa-search" aria-hidden="true"></i>
+                            <input type="search" id="menuSearchInput" class="form-control" data-menu-search
+                                placeholder="Buscar producto..." aria-label="Buscar en el menú" autocomplete="off">
+                            <button type="button" class="menu-search-clear" data-menu-search-clear
+                                aria-label="Limpiar búsqueda" hidden>
+                                <i class="fa fa-times" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <nav class="menu-tabs-scroll" aria-label="Categorías del menú">
+                            <ul class="nav nav-pills menu-tabs-nav mb-0">
+                                <li class="nav-item">
+                                    <button type="button" class="d-flex align-items-center text-start menu-tab menu-tab-all active"
+                                        data-menu-all aria-pressed="true">
+                                        <i class="fa fa-th-large menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Todo el menú</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#entradas">
+                                        <i class="fa fa-bread-slice menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Entradas</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#ensaladas">
+                                        <i class="fa fa-leaf menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Ensaladas</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#carnes">
+                                        <i class="fa fa-drumstick-bite menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Carnes y Parrillas</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#pastas">
+                                        <i class="fa fa-utensils menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Pastas</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#pizzas">
+                                        <i class="fa fa-pizza-slice menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Pizzas</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#sushi">
+                                        <i class="fa fa-fish menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Sushi</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#promociones">
+                                        <i class="fa fa-tags menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Promociones</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#bebidas">
+                                        <i class="fa fa-glass-martini-alt menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Cócteles</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#postres">
+                                        <i class="fa fa-ice-cream menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Postres</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="d-flex align-items-center text-start menu-tab" data-bs-toggle="pill" href="#interno">
+                                        <i class="fa fa-star menu-tab-icon me-2" aria-hidden="true"></i>
+                                        <span class="menu-tab-label">Precio al interno</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <p class="menu-search-status" data-menu-status aria-live="polite"></p>
                 </div>
-                <div class="tab-class text-center wow fadeInUp" data-wow-delay="0.2s">
+                <div class="tab-class is-menu-filtering text-center wow fadeInUp" data-wow-delay="0.2s">
                     <div class="tab-content">
                         <div id="entradas" class="tab-pane fade show p-0 active" data-category-pane="entradas">
                             <div class="menu-category-head">
@@ -1211,7 +1232,7 @@
                             <div class="row g-4">
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 americana + refresco.png" alt="1 Pizza Americana Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/1 americana + refresco.jpeg" alt="1 Pizza Americana Familiar + Refresco 1L" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">1 Pizza Americana Familiar + Refresco 1L</h5>
@@ -1226,7 +1247,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 hawaiana + refresco.png" alt="1 Pizza Hawaiana Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/1 hawaiana + refresco.jpeg" alt="1 Pizza Hawaiana Familiar + Refresco 1L" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">1 Pizza Hawaiana Familiar + Refresco 1L</h5>
@@ -1241,7 +1262,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 peperoni + refresco.png" alt="1 Pizza Pepperoni Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/1 peperoni + refresco.jpeg" alt="1 Pizza Pepperoni Familiar + Refresco 1L" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">1 Pizza Pepperoni Familiar + Refresco 1L</h5>
@@ -1256,7 +1277,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 florencia + refresco.png" alt="1 Pizza Florencia Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/1 florencia + refresco.jpeg" alt="1 Pizza Florencia Familiar + Refresco 1L" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">1 Pizza Florencia Familiar + Refresco 1L</h5>
@@ -1271,7 +1292,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/2 pizzas americanas.png" alt="2 Pizzas Americana Familiar" loading="lazy">
+                                        <img src="img/Solo delivery/2 pizzas americanas.jpeg" alt="2 Pizzas Americana Familiar" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">2 Pizzas Americana Familiar</h5>
@@ -1286,7 +1307,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/2 peperoni + refresco.png" alt="2 Pizzas Pepperoni Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/2 peperoni + refresco.jpeg" alt="2 Pizzas Pepperoni Familiar + Refresco 1L" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">2 Pizzas Pepperoni Familiar + Refresco 1L</h5>
@@ -1301,7 +1322,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/2 florencias + refresco.png" alt="2 Pizzas Florencias Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/2 florenncia + refresco.jpeg" alt="2 Pizzas Florencias Familiar + Refresco 1L" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">2 Pizzas Florencias Familiar + Refresco 1L</h5>
@@ -1316,7 +1337,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/2 hawaianas + refresco.png" alt="2 Pizzas Hawaianas Familiar + Refresco 1L" loading="lazy">
+                                        <img src="img/Solo delivery/2 hawaiana + refresco.jpeg" alt="2 Pizzas Hawaianas Familiar + Refresco 1L" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">2 Pizzas Hawaianas Familiar + Refresco 1L</h5>
@@ -1334,7 +1355,7 @@
                             <div class="row g-4">
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 americana + 12 rolls + refresco.png" alt="1 Pizza Americana Familiar + 12 Rolls" loading="lazy">
+                                        <img src="img/Solo delivery/1 americana + 12 rolls + refresco.jpeg" alt="1 Pizza Americana Familiar + 12 Rolls" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">1 Pizza Americana Familiar + 12 Rolls</h5>
@@ -1349,7 +1370,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 florenncia + 12 rolls.png" alt="1 Pizza Florencia Familiar + 12 Rolls" loading="lazy">
+                                        <img src="img/Solo delivery/1 florenncia + 12 rolls.jpeg" alt="1 Pizza Florencia Familiar + 12 Rolls" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">1 Pizza Florencia Familiar + 12 Rolls</h5>
@@ -1364,7 +1385,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/2 americana + 12 rolls + refresco.png" alt="2 Pizzas Americanas Familiar + Refresco 1L + 12 Rolls" loading="lazy">
+                                        <img src="img/Solo delivery/2 americana + 12 rolls + refresco.jpeg" alt="2 Pizzas Americanas Familiar + Refresco 1L + 12 Rolls" loading="eager">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">2 Pizzas Americanas Familiar + Refresco 1L + 12 Rolls</h5>
@@ -1379,7 +1400,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Solo delivery/1 florenncia + 12 rolls + refresco.png" alt="2 Pizzas Florencias Familiar + Refresco 1L + 12 Rolls" loading="lazy">
+                                        <img src="img/Solo delivery/2 florenncia + 12 rolls + refresco.jpeg" alt="2 Pizzas Florencias Familiar + Refresco 1L + 12 Rolls" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">2 Pizzas Florencias Familiar + Refresco 1L + 12 Rolls</h5>
@@ -1402,7 +1423,7 @@
                             <div class="row g-4">
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Shots de tequila.png" alt="Shots de Tequila" loading="lazy">
+                                        <img src="img/bebidas/Shots de tequila.jpeg" alt="Shots de Tequila" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Shots de Tequila</h5>
@@ -1417,7 +1438,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/piña colada.png" alt="Piña Colada" loading="lazy">
+                                        <img src="img/bebidas/piña colada.jpeg" alt="Piña Colada" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Piña Colada</h5>
@@ -1432,7 +1453,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Pantera rosa.png" alt="Pantera Rosa" loading="lazy">
+                                        <img src="img/bebidas/Pantera rosa.jpeg" alt="Pantera Rosa" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Pantera Rosa</h5>
@@ -1447,7 +1468,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Ruso negro.png" alt="Ruso Negro" loading="lazy">
+                                        <img src="img/bebidas/Ruso negro.jpeg" alt="Ruso Negro" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Ruso Negro</h5>
@@ -1462,7 +1483,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Ruso blanco.png" alt="Ruso Blanco" loading="lazy">
+                                        <img src="img/bebidas/Ruso blanco.jpeg" alt="Ruso Blanco" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Ruso Blanco</h5>
@@ -1477,7 +1498,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/The beach.png" alt="Sex on the Beach" loading="lazy">
+                                        <img src="img/bebidas/The beach.jpeg" alt="Sex on the Beach" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Sex on the Beach</h5>
@@ -1492,7 +1513,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Nube Fresa.png" alt="Nube Fresa" loading="lazy">
+                                        <img src="img/bebidas/Nube Fresa.jpeg" alt="Nube Fresa" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Nube Fresa</h5>
@@ -1507,7 +1528,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Reina.png" alt="Súper Margarita Reina" loading="lazy">
+                                        <img src="img/bebidas/Reina.jpeg" alt="Súper Margarita Reina" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Súper Margarita Reina</h5>
@@ -1522,7 +1543,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Reina Pasion.png" alt="Súper Margarita Reina Pasión" loading="lazy">
+                                        <img src="img/bebidas/Reina Pasion.jpeg" alt="Súper Margarita Reina Pasión" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Súper Margarita Reina Pasión</h5>
@@ -1537,7 +1558,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/bebidas/Reina blue.png" alt="Súper Margarita Reina Blue" loading="lazy">
+                                        <img src="img/bebidas/Reina blue.jpeg" alt="Súper Margarita Reina Blue" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Súper Margarita Reina Blue</h5>
@@ -1560,7 +1581,7 @@
                             <div class="row g-4">
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal">
-                                        <img src="img/Postres/Fresas con crema.png" alt="Fresas con Crema" loading="lazy">
+                                        <img src="img/Postres/Fresas con crema.jpeg" alt="Fresas con Crema" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Fresas con Crema</h5>
@@ -1585,7 +1606,7 @@
                             <div class="row g-4">
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Almuersos/Pollo a la plancha.png" alt="Pollo a la Plancha" loading="lazy">
+                                        <img src="img/Almuersos/Pollo a la plancha.jpeg" alt="Pollo a la Plancha" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Pollo a la Plancha</h5>
@@ -1600,7 +1621,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Almuersos/Lomito especial.png" alt="Lomito Especial" loading="lazy">
+                                        <img src="img/Almuersos/Lomito especial.jpeg" alt="Lomito Especial" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Lomito Especial</h5>
@@ -1615,7 +1636,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Almuersos/Cordon bleu.png" alt="Cordon Bleu" loading="lazy">
+                                        <img src="img/Almuersos/Cordon bleu.jpeg" alt="Cordon Bleu" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Cordon Bleu</h5>
@@ -1630,7 +1651,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Almuersos/Pollo empanizado crujiente.png" alt="Pollo Empanizado Crujiente" loading="lazy">
+                                        <img src="img/Almuersos/Pollo empanizado crujiente.jpeg" alt="Pollo Empanizado Crujiente" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Pollo Empanizado Crujiente</h5>
@@ -1645,7 +1666,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Almuersos/chuleta a la plancha.png" alt="Chuleta a la Plancha" loading="lazy">
+                                        <img src="img/Almuersos/chuleta a la plancha.jpeg" alt="Chuleta a la Plancha" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Chuleta a la Plancha</h5>
@@ -1663,7 +1684,7 @@
                             <div class="row g-4">
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Postres/Pie de limon.png" alt="Pie de Limón" loading="lazy">
+                                        <img src="img/Postres/Pie de limon.jpeg" alt="Pie de Limón" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Pie de Limón</h5>
@@ -1678,7 +1699,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Postres/selva negra.png" alt="Selva Negra" loading="lazy">
+                                        <img src="img/Postres/selva negra.jpeg" alt="Selva Negra" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Selva Negra</h5>
@@ -1693,7 +1714,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Postres/Re velvet.png" alt="Red Velvet" loading="lazy">
+                                        <img src="img/Postres/Re velvet.jpeg" alt="Red Velvet" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Red Velvet</h5>
@@ -1708,7 +1729,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Postres/Mil hojas.png" alt="Mil Hojas" loading="lazy">
+                                        <img src="img/Postres/Mil hojas.jpeg" alt="Mil Hojas" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Mil Hojas</h5>
@@ -1723,7 +1744,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Postres/quesillo.png" alt="Quesillo" loading="lazy">
+                                        <img src="img/Postres/quesillo.jpeg" alt="Quesillo" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Quesillo</h5>
@@ -1738,7 +1759,7 @@
                                 </div>
                                 <div class="col-lg-6">
                                     <div class="menu-item" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#menuImageModal" data-no-price="true">
-                                        <img src="img/Postres/3 leches.png" alt="Tres Leches" loading="lazy">
+                                        <img src="img/Postres/3 leches.jpeg" alt="Tres Leches" loading="lazy">
                                         <div class="menu-item-body">
                                             <div class="menu-item-top">
                                                 <h5 class="menu-name">Tres Leches</h5>
@@ -1772,7 +1793,7 @@
                 <div class="row g-5">
                     <div class="col-lg-4 col-md-6">
                         <div class="footer-brand">
-                            <span class="footer-logo-wrap"><img src="img/logo.png" alt="El Dorado Bistro" class="footer-logo" data-logo-role="emblem"></span>
+                            <span class="footer-logo-wrap"><img src="img/logo.png" alt="El Dorado Bistro" class="footer-logo" data-logo-role="primary"></span>
                             <div>
                                 <h4 class="footer-brand-name mb-1">El Dorado Bistro</h4>
                                 <span class="footer-brand-tagline">Gastronomía · Café · Bar</span>
@@ -1919,12 +1940,13 @@
 
     <!-- Template Javascript -->
     <script src="js/modules/config.js"></script>
-    <script src="js/modules/brand.js?v=20261212f"></script>
+    <script src="js/modules/brand.js?v=20261213a"></script>
     <script src="js/modules/ui.js"></script>
     <script src="js/modules/prices.js?v=20261212e"></script>
     <script src="js/modules/menu-modal.js?v=20261212e"></script>
-    <script src="js/modules/cart.js?v=20261212e"></script>
-    <script src="js/main.js"></script>
+    <script src="js/modules/cart.js?v=20261213a"></script>
+    <script src="js/modules/menu-filter.js?v=20261218m"></script>
+    <script src="js/main.js?v=20261218m"></script>
 </body>
 
 </html>

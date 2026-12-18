@@ -2,28 +2,30 @@ window.ElDorado = window.ElDorado || {};
 
 /*
  * ============================================================
- *  LOGOS DE MARCA - AJUSTA AQUÍ LAS RUTAS DE LOS ARCHIVOS
+ *  IDENTIDAD DE MARCA - CONFIGURACIÓN GLOBAL
  * ============================================================
- *  Logo principal / circular:
- *    - Diciembre (mes 11)  -> 'img/Logo-navidad.png'
- *    - Enero a noviembre   -> 'img/logo.png'
+ *  Un solo interruptor controla el logo principal en TODAS las
+ *  vistas (navbar, hero, cargador, "sobre nosotros" y footer).
  *
- *  Emblema / ícono de la marca (barra superior, favicon y footer):
- *    - 'img/Logo solo leon.png'  (león dorado en PNG transparente)
+ *  LOGO_MODE:
+ *    - 'classic'  -> 'img/logo.png' en todas las vistas (por defecto)
+ *    - 'december' -> 'img/Logo-navidad.png' en todas las vistas
+ *    - 'auto'     -> cambia automáticamente en diciembre
  *
- *  Favicon:
- *    - 'img/Logo solo leon.png'
+ *  Para activar la temporada navideña en todo el sitio:
+ *    ElDorado.brand.setMode('december');
  *
- *  Fallback seguro si algún archivo no carga:
- *    - El logo principal cae a 'img/logo.png' y luego al emblema.
- *    - El emblema cae a 'img/logo.png' como último recurso.
+ *  También puedes definirlo antes de cargar los scripts con:
+ *    window.EL_DORADO_LOGO_MODE = 'december';
  *
- *  Para usar otros nombres o ubicaciones, edita únicamente el
- *  objeto LOGO_PATHS que aparece justo debajo.
+ *  El emblema (león dorado) y el favicon se mantienen estables
+ *  para conservar la marca compacta de la barra superior.
  * ============================================================
  */
 window.ElDorado.brand = (function () {
   'use strict';
+
+  const LOGO_MODE = 'classic';
 
   const LOGO_PATHS = {
     december: 'img/Logo-navidad.png',
@@ -33,8 +35,17 @@ window.ElDorado.brand = (function () {
     fallback: 'img/logo.png'
   };
 
+  const MODES = ['classic', 'december', 'auto'];
+  let activeMode = LOGO_MODE;
+
   function seasonForMonth(month) {
     return month === 11 ? 'december' : 'standard';
+  }
+
+  function resolveSeason(mode, month) {
+    if (mode === 'december') return 'december';
+    if (mode === 'classic') return 'standard';
+    return seasonForMonth(typeof month === 'number' ? month : new Date().getMonth());
   }
 
   function primaryPathForSeason(season) {
@@ -84,11 +95,25 @@ window.ElDorado.brand = (function () {
     }
   }
 
-  function apply(month) {
-    const targetMonth = typeof month === 'number' ? month : new Date().getMonth();
-    const season = seasonForMonth(targetMonth);
+  function apply(input) {
+    let mode = activeMode;
+    let month;
+
+    // Compatibilidad con la API anterior: apply(mes) activa el modo automático.
+    if (typeof input === 'number') {
+      mode = 'auto';
+      month = input;
+    } else if (typeof input === 'string') {
+      mode = input;
+    } else if (input && typeof input === 'object') {
+      if (typeof input.mode === 'string') mode = input.mode;
+      if (typeof input.month === 'number') month = input.month;
+    }
+
+    const season = resolveSeason(mode, month);
     const primary = primaryPathForSeason(season);
     const emblem = LOGO_PATHS.emblem;
+    activeMode = mode;
 
     document.querySelectorAll('[data-logo-role="primary"]').forEach(function (element) {
       if (element.tagName === 'IMG') setImageSource(element, primary, 'primary');
@@ -102,22 +127,36 @@ window.ElDorado.brand = (function () {
     const favicon = document.querySelector('link[rel="icon"]');
     if (favicon) favicon.setAttribute('href', LOGO_PATHS.favicon);
 
-    // Marca de diagnóstico útil para pruebas o para estilos por temporada.
+    // Marcas de diagnóstico útiles para pruebas o para estilos por temporada.
     document.documentElement.setAttribute('data-logo-season', season);
+    document.documentElement.setAttribute('data-logo-mode', mode);
 
-    return { season: season, primary: primary, emblem: emblem };
+    return { season: season, primary: primary, emblem: emblem, mode: mode };
+  }
+
+  function setMode(mode) {
+    if (MODES.indexOf(mode) === -1) return apply();
+    return apply({ mode: mode });
   }
 
   function init() {
-    // Para probar el logo de enero a noviembre desde la consola:
-    //   window.EL_DORADO_FORCE_MONTH = 0; ElDorado.brand.init();
-    const forcedMonth = window.EL_DORADO_FORCE_MONTH;
-    apply(typeof forcedMonth === 'number' ? forcedMonth : undefined);
+    // Permite probar temporalmente otro logo desde la consola o antes de cargar:
+    //   window.EL_DORADO_LOGO_MODE = 'december'; ElDorado.brand.init();
+    //   window.EL_DORADO_FORCE_MONTH = 11; ElDorado.brand.init(); // modo auto
+    if (typeof window.EL_DORADO_FORCE_MONTH === 'number') {
+      apply({ mode: 'auto', month: window.EL_DORADO_FORCE_MONTH });
+      return;
+    }
+    const mode = window.EL_DORADO_LOGO_MODE || LOGO_MODE;
+    apply({ mode: mode });
   }
 
   return {
     init: init,
     apply: apply,
+    setMode: setMode,
+    getMode: function () { return activeMode; },
+    modes: MODES,
     paths: LOGO_PATHS
   };
 })();
